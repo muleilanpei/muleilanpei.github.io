@@ -18,7 +18,7 @@ redirect_from:
 <span class='anchor' id='about-me'></span>
 # 🙋‍♂️ About Me
 
-Hi, I'm ***Muleilan Pei (裴穆雷澜)***. I received the Ph.D. degree in [Electronic and Computer Engineering (ECE)](https://ece.hkust.edu.hk/) with the [Robotics Institute](https://ri.hkust.edu.hk/) at [The Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/) in 2026, supervised by [Prof. Shaojie Shen](https://ece.hkust.edu.hk/eeshaojie) and [Prof. Michael Yu Wang](https://ece.hkust.edu.hk/mywang). Previously, I received the B.Eng. degree in Automation and the M.Eng. degree in Control Science and Engineering at the [Harbin Institute of Technology (HIT)](http://en.hit.edu.cn/), in 2019 and 2021, respectively, supervised by <a href="http://homepage.hit.edu.cn/wangch">[Prof. Changhong Wang]</a>.
+Hi, I'm ***Muleilan Pei (裴穆雷澜)***. I received the Ph.D. degree in [Electronic and Computer Engineering (ECE)](https://ece.hkust.edu.hk/) with the [Robotics Institute](https://ri.hkust.edu.hk/) at [The Hong Kong University of Science and Technology (HKUST)](https://hkust.edu.hk/) in 2026, supervised by [Prof. Shaojie Shen](https://ece.hkust.edu.hk/eeshaojie) and [Prof. Michael Yu Wang](https://ece.hkust.edu.hk/mywang). Previously, I received the B.Eng. degree in Automation and the M.Eng. degree in Control Science and Engineering at the [Harbin Institute of Technology (HIT)](http://en.hit.edu.cn/), in 2019 and 2021, respectively, supervised by <a href="http://homepage.hit.edu.cn/wangch">Prof. Changhong Wang</a>.
 
 **Research Interests:** Robot Learning, Reinforcement Learning, Computer Vision, Physical AI, End-to-End Autonomous Driving.
 
@@ -98,6 +98,7 @@ Hi, I'm ***Muleilan Pei (裴穆雷澜)***. I received the Ph.D. degree in [Elect
     *IEEE International Conference on Unmanned Systems (ICUS)*, 2020.  
     <!-- [[Paper](#)] -->
 
+<span class='anchor' id='-honors-and-awards'></span>
 # 🎖 Honors and Awards
 - National Scholarship (Three times, <a href="https://wap.peopleapp.com/article/3866834/3719800">Top 100 Representative in China 2018</a>), 2017, 2018, 2020
 - <a href="https://cerg1.ugc.edu.hk/hkpfs/index.html">Hong Kong PhD Fellowship</a> (The highest scholarship for PhD students in Hong Kong), 2021 - 2025
@@ -111,17 +112,16 @@ Hi, I'm ***Muleilan Pei (裴穆雷澜)***. I received the Ph.D. degree in [Elect
 - Recipient of the Engineering Leadership Program, 2017
 - Recipient of the Outstanding Talents Program, 2020
 - First Prize in the 8th Chinese Mathematics Competitions, 2016
-- Second Prize in the National Training Programs for Innovation &#38 Entrepreneurship, 2018
-- Second Prize in the 11th National Contest on Energy Saving &#38 Emission Reduction, 2018
-- Honorable Mention in American Mathematical Contest In Modeling, 2018
+- Second Prize in the National Training Programs for Innovation & Entrepreneurship, 2018
+- Second Prize in the 11th National Contest on Energy Saving & Emission Reduction, 2018
+- Honorable Mention in the American Mathematical Contest in Modeling, 2018
 - Merit Student of Heilongjiang Province, 2018
 - Outstanding Student Cadre of Harbin Institute of Technology, 2017
 - Outstanding Graduates of Harbin Institute of Technology (Twice), 2019, 2021
 
 <span class='anchor' id='-educations'></span>
 # 📖 Educations
-- *2021.09 - 2026.10*, **Ph.D.**, Electronic and Computer Engineering, The Hong Kong University of Science and technology (HKUST),  Supervisor: Prof. Shaojie Shen
-<a href="https://ece.hkust.edu.hk/eeshaojie">Prof. Shaojie Shen</a> & <a href="https://ece.hkust.edu.hk/mywang">Prof. Michael Yu Wang</a>
+- *2021.09 - 2026.10*, **Ph.D.**, Electronic and Computer Engineering, The Hong Kong University of Science and technology (HKUST),  Supervisor: <a href="https://ece.hkust.edu.hk/eeshaojie">Prof. Shaojie Shen</a> & <a href="https://ece.hkust.edu.hk/mywang">Prof. Michael Yu Wang</a>
 - *2019.09 - 2021.08*, **M.Eng.**, Control Science and Engineering, Harbin Institute of Technology (HIT), Supervisor: <a href="http://homepage.hit.edu.cn/wangch">Prof. Changhong Wang</a>
 - *2015.09 - 2019.08*, **B.Eng.**, Automation, Harbin Institute of Technology (HIT), Supervisor: <a href="http://homepage.hit.edu.cn/wangch">Prof. Changhong Wang</a>
 
